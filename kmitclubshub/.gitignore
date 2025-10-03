@@ -1,0 +1,50 @@
+# =========================
+# Node.js dependencies
+# =========================
+node_modules/
+backend/node_modules/
+my-app/node_modules/
+
+# =========================
+# Build artifacts
+# =========================
+dist/
+build/
+my-app/dist/
+my-app/build/
+backend/dist/
+backend/build/
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =========================
+# Environment variables (all folders)
+# =========================
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# =========================
+# Tooling caches
+# =========================
+.my-cache/
+.cache/
+.parcel-cache/
+coverage/
+.temp/
+
+# =========================
+# Editors/OS files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
